@@ -1,0 +1,108 @@
+position_weights:
+  16: # Analista Financeiro
+    score_pt: 0.25
+    score_rl: 0.35
+    score_cg: 0.40
+    education: 0.30
+    salary: -0.10
+    schedule: 0.05
+    experience: 0.25
+
+  65: # Assessor de Imprensa
+    score_pt: 0.35
+    score_rl: 0.25
+    score_cg: 0.40
+    education: 0.25
+    salary: -0.05
+    schedule: 0.10
+    experience: 0.20
+
+  18: # Assistente Administrativo
+    score_pt: 0.30
+    score_rl: 0.30
+    score_cg: 0.40
+    education: 0.20
+    salary: -0.10
+    schedule: 0.10
+    experience: 0.20
+
+  8: # Executivo(a) de Atendimento
+    score_pt: 0.25
+    score_rl: 0.35
+    score_cg: 0.40
+    education: 0.25
+    salary: -0.05
+    schedule: 0.10
+    experience: 0.25
+
+  53: # Desenvolvedor Front-end
+    score_pt: 0.20
+    score_rl: 0.35
+    score_cg: 0.45
+    education: 0.20
+    salary: -0.05
+    schedule: 0.05
+    experience: 0.30
+
+  10: # Diretor(a) de Arte
+    score_pt: 0.15
+    score_rl: 0.25
+    score_cg: 0.60
+    education: 0.20
+    salary: -0.05
+    schedule: 0.05
+    experience: 0.25
+
+  87: # Estagiária(o) de Desenvolvimento Web
+    score_pt: 0.30
+    score_rl: 0.30
+    score_cg: 0.40
+    education: 0.10
+    salary: -0.20
+    schedule: 0.10
+    experience: 0.10
+
+  4: # Recepcionista
+    score_pt: 0.40
+    score_rl: 0.30
+    score_cg: 0.30
+    education: 0.10
+    salary: -0.10
+    schedule: 0.10
+    experience: 0.10
+
+  28: # Revisor
+    score_pt: 0.45
+    score_rl: 0.25
+    score_cg: 0.30
+    education: 0.25
+    salary: -0.05
+    schedule: 0.05
+    experience: 0.20
+
+  12: # Redator(a)
+    score_pt: 0.40
+    score_rl: 0.25
+    score_cg: 0.35
+    education: 0.20
+    salary: -0.05
+    schedule: 0.05
+    experience: 0.15
+
+  62: # Social Media
+    score_pt: 0.25
+    score_rl: 0.25
+    score_cg: 0.50
+    education: 0.20
+    salary: -0.10
+    schedule: 0.10
+    experience: 0.25
+
+default_weights:
+  score_pt: 0.30
+  score_rl: 0.30
+  score_cg: 0.40
+  education: 0.20
+  salary: -0.10
+  schedule: 0.05
+  experience: 0.20
